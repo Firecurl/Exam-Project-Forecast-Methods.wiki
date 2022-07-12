@@ -1,3 +1,0 @@
-# first idea of a class diagramm
-
-![class diagramm](http://www.plantuml.com/plantuml/png/XP0nJWGn34Nxd28b57i1HB45uW0KK9l9LoPIueni1rY9ut0JBiOEEnGZZ2ZZzwF_zOvg93PQ3U5f1XdalWicKhjzFnocOYVlhaO6TN_qmIOdb-a2cWhL1-JIMNyrnfjuHpQQSt_iCaEKCkhd1sTuVrCVpnNHq1O8sH1SNJknmXPry9_ijN1oePeKpl_ogVQHz9m8gxtpdLweL5gduOtQKg4nN0IwCFmezEbUeX-wLA_ACnX2THkxrJfWw_JGlj1BXFtxs-DKHq9idMtMI9oYWdJT6uxWD5hz0W00)
