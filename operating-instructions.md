@@ -4,7 +4,9 @@ Our console application is created for people who want to get a weather forecast
 
 # How to use it?
 
-At first you will be asked, if you would like to know the general weather of a country or a forecast - you decide.
+Please open the 'publish' folder ad than the 'WeatherApplication.exe' file.
+
+After oppening the program you will be asked, if you would like to know the general weather of a country or a forecast - you decide.
 
 If you decide for the first option you will get a list of possible countrys and then you choose one of those and get the facts about the rainy days and temperature in the four seasons.
 
