@@ -4,7 +4,7 @@ Our console application is created for people who want to get a weather forecast
 
 # How to use it?
 
-Please open the 'publish' folder ad than the 'WeatherApplication.exe' file.
+Please open the 'publish' folder and than the 'WeatherApplication.exe' file.
 
 After oppening the program you will be asked, if you would like to know the general weather of a country or a forecast - you decide.
 
